@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sreekumar A - Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Sreekumar A, an aspiring software developer skilled in Python, C, SQL, and Java.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">Sreekumar A</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Hello, I'm <span class="highlight">Sreekumar A</span></h1>
+                <p class="hero-subtitle">Aspiring Software Developer</p>
+                <p class="hero-description" style="color: #a0a0a0; margin-bottom: 2rem; font-size: 1.1rem;">
+                    Enthusiastic and detail-oriented developer with strong proficiency in Python, C, and SQL.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="circle-visual"></div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>I am an enthusiastic and detail-oriented aspiring software developer with strong proficiency
+                            in Python, C, and SQL, along with a foundational understanding of Java.</p>
+                        <p>Skilled in problem-solving, algorithm development, and database management, I am capable of
+                            writing efficient, maintainable code. I am passionate about software development and
+                            continuously learning new technologies to enhance my problem-solving capabilities.</p>
+                        <p><strong>Education:</strong> MCA from Mar Athanasius College of Engineering (9.08 CGPA) | BCA
+                            from Jamia Nadiwyya Arts and Science College (83.31%).</p>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">C</div>
+                        <div class="skill-item">SQL</div>
+                        <div class="skill-item">Java</div>
+                        <div class="skill-item">MySQL</div>
+                        <div class="skill-item">HTML/CSS</div>
+                        <div class="skill-item">JavaScript</div>
+                        <div class="skill-item">Django</div>
+                        <div class="skill-item">Git/GitHub</div>
+                        <div class="skill-item">Machine Learning</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <div class="container">
+                <h2 class="section-title">Experience</h2>
+                <div class="projects-grid"> <!-- Reusing grid layout for experience cards -->
+                    <div class="project-card" style="border-color: var(--secondary-color);">
+                        <div class="project-info">
+                            <h3>Web Developer Intern</h3>
+                            <p style="color: var(--primary-color); font-weight: 600;">BI Enterprises | June 2025 – July
+                                2025</p>
+                            <ul style="list-style: disc; padding-left: 1.5rem; color: #aaa; margin-bottom: 1rem;">
+                                <li>Developed and styled responsive web pages using HTML, CSS, JavaScript, and
+                                    Bootstrap.</li>
+                                <li>Built backend features with Python Django and integrated a price prediction ML model
+                                    using scikit-learn.</li>
+                                <li>Collaborated via GitLab, tested modules for performance and security.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-info">
+                            <h3>Password Strength Checker</h3>
+                            <p>Developed a CLI tool for password validation with a 5-criteria scoring algorithm.
+                                Implemented efficient character validation using generator expressions and integrated
+                                common password detection to prevent dictionary attacks.</p>
+                            <div class="project-links">
+                                <a href="#" class="link-text">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-info">
+                            <h3>House Price Prediction Model</h3>
+                            <p>Developed a predictive model for residential property prices using a Kaggle dataset.
+                                Performed EDA, feature engineering, and data preprocessing. Achieved R² score of 0.82
+                                using Linear Regression.</p>
+                            <div class="project-links">
+                                <a href="#" class="link-text">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="section">
+            <div class="container">
+                <h2 class="section-title">Achievements & Activities</h2>
+                <div class="achievements-list">
+                    <div class="achievement-item">
+                        <span class="achievement-icon">🏆</span>
+                        <div class="achievement-details">
+                            <h3>Tech Fest Team Head</h3>
+                            <p>Led a team of volunteers for the college’s annual tech fest (BCA). Responsible for event
+                                coordination and team management.</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <span class="achievement-icon">🏏</span>
+                        <div class="achievement-details">
+                            <h3>Vice-Captain, Cricket Team</h3>
+                            <p>Led the 10th-grade team in inter-school tournaments, focusing on strategy and team
+                                motivation.</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <span class="achievement-icon">✍️</span>
+                        <div class="achievement-details">
+                            <h3>College Magazine Editor</h3>
+                            <p>Managed editorial content and coordinated with contributors to publish the annual college
+                                magazine.</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <span class="achievement-icon">📜</span>
+                        <div class="achievement-details">
+                            <h3>Certifications</h3>
+                            <p>Python Basics, SQL Basics (HackerRank), Intro to Generative AI (Simplilearn), AWS Machine
+                                Learning Basics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <p class="contact-text">I'm currently open to new opportunities. Feel free to reach out via email or
+                        connect on social media!</p>
+                    <a href="mailto:sreekuneelambari@gmail.com" class="btn btn-primary">sreekuneelambari@gmail.com</a>
+                    <div class="social-links">
+                        <a href="https://github.com/sreekumar2003" target="_blank" aria-label="GitHub">GitHub</a>
+                        <a href="https://www.linkedin.com/in/sreekumar2003" target="_blank"
+                            aria-label="LinkedIn">LinkedIn</a>
+                        <a href="https://www.hackerrank.com/profile/sreekuwandoor" target="_blank"
+                            aria-label="HackerRank">HackerRank</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Sreekumar A. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
